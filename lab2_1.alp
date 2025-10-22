@@ -4,7 +4,7 @@
 	         AnyLogic Project File
 *************************************************
 -->
-<AnyLogicWorkspace WorkspaceVersion="1.9" AnyLogicVersion="8.9.6.202509050523" AlpVersion="8.9.6">
+<AnyLogicWorkspace WorkspaceVersion="1.9" AnyLogicVersion="8.9.6.202509050524" AlpVersion="8.9.6">
 <Model>
 	<Id>1759588550040</Id>
 	<Name><![CDATA[lab2_1]]></Name>
@@ -321,10 +321,10 @@
 					</StatisticsItem>
 					<StatisticsItem>
 						<Id>1759689949707</Id>
-						<Name><![CDATA[Susceptible]]></Name>
+						<Name><![CDATA[Vulnerable]]></Name>
 						<Type>count</Type>
 						<Expression><![CDATA[]]></Expression>
-						<Condition><![CDATA[agent.inState(Computer.Susceptible);]]></Condition>
+						<Condition><![CDATA[agent.inState(Computer.Vulnerable);]]></Condition>
 					</StatisticsItem>
 					<StatisticsItem>
 						<Id>1759689950925</Id>
@@ -548,9 +548,9 @@
 					<Id>1759690042549</Id>
 					<Expression><![CDATA[my_dataset1]]></Expression>
 					<Color>-16776961</Color>
-					<Expression2><![CDATA[computers.Susceptible()]]></Expression2>
+					<Expression2><![CDATA[computers.Vulnerable()]]></Expression2>
 					<Expression2Flag>true</Expression2Flag>
-							<Title><![CDATA[Susceptible]]></Title>
+							<Title><![CDATA[Vulnerable]]></Title>
 					</DatasetExpression>
 					<DatasetExpression>
 					<Id>1759690045360</Id>
@@ -811,15 +811,15 @@
 			<StatechartElements>
 				<StatechartElement Class="State" ParentState="ROOT_NODE">
 					<Id>1759687089939</Id>
-					<Name><![CDATA[Susceptible]]></Name>
+					<Name><![CDATA[Vulnerable]]></Name>
 					<X>360</X><Y>330</Y>
 					<Label><X>10</X><Y>10</Y></Label>
 					<PublicFlag>false</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
 					<ShowLabel>true</ShowLabel>
 					<Properties Width="100" Height="30">
-						<EntryAction><![CDATA[shapeBox.setFillColor(purple)]]></EntryAction>
-						<FillColor>-8388480</FillColor>
+						<EntryAction><![CDATA[shapeBox.setFillColor(blue)]]></EntryAction>
+						<FillColor>-16776961</FillColor>
 					</Properties>
 				</StatechartElement>
 				<StatechartElement Class="State" ParentState="ROOT_NODE">
@@ -844,8 +844,8 @@
 					<PresentationFlag>true</PresentationFlag>
 					<ShowLabel>true</ShowLabel>
 					<Properties Width="100" Height="30">
-						<EntryAction><![CDATA[shapeBox.setFillColor(lime)]]></EntryAction>
-						<FillColor>-16711936</FillColor>
+						<EntryAction><![CDATA[shapeBox.setFillColor(green)]]></EntryAction>
+						<FillColor>-16744448</FillColor>
 					</Properties>
 				</StatechartElement>
 				<StatechartElement Class="Branch" ParentState="ROOT_NODE">

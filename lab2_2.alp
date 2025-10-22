@@ -4,7 +4,7 @@
 	         AnyLogic Project File
 *************************************************
 -->
-<AnyLogicWorkspace WorkspaceVersion="1.9" AnyLogicVersion="8.9.6.202509050523" AlpVersion="8.9.6">
+<AnyLogicWorkspace WorkspaceVersion="1.9" AnyLogicVersion="8.9.6.202509050524" AlpVersion="8.9.6">
 <Model>
 	<Id>1759583494725</Id>
 	<Name><![CDATA[lab2_2]]></Name>
@@ -111,7 +111,7 @@
 			<Variables>
 				<Variable Class="StockVariable">
 					<Id>1759583589894</Id>
-					<Name><![CDATA[Susceptible]]></Name>
+					<Name><![CDATA[Vulnerable]]></Name>
 					<Unit></Unit> 
 					<X>100</X><Y>150</Y>
 					<Label><X>-55</X><Y>-25</Y></Label>
@@ -169,7 +169,7 @@
 					<PresentationFlag>true</PresentationFlag>
 					<ShowLabel>true</ShowLabel>
 					<Properties SourceId="1759583589894" TargetId="1759583654107" External="false" Constant="false" Array="false">
-						<Formula><![CDATA[P1_InfectionChance*Susceptible*Infected/population]]></Formula>
+						<Formula><![CDATA[P1_InfectionChance*Vulnerable*Infected/population]]></Formula>
 						<Color>-4073239</Color>
 						<ValveIndex>1</ValveIndex>
 						<Points>
@@ -367,7 +367,7 @@
 					<PolarityPosition>0.95</PolarityPosition>
 					<Direction><X>-40</X><Y>-80</Y></Direction>
 					<Id>1759584289444</Id>
-					<Name><![CDATA[population - Susceptible]]></Name>
+					<Name><![CDATA[population - Vulnerable]]></Name>
 					<X>140</X><Y>230</Y>
 					<Label><X>40</X><Y>-50</Y></Label>
 					<PublicFlag>false</PublicFlag>
@@ -382,7 +382,7 @@
 					<PolarityPosition>0.95</PolarityPosition>
 					<Direction><X>0</X><Y>150</Y></Direction>
 					<Id>1759584506402</Id>
-					<Name><![CDATA[Susceptible - flow]]></Name>
+					<Name><![CDATA[Vulnerable - flow]]></Name>
 					<X>100</X><Y>150</Y>
 					<Label><X>40</X><Y>-50</Y></Label>
 					<PublicFlag>false</PublicFlag>
@@ -650,9 +650,9 @@
 					<Id>1759587177570</Id>
 					<Expression><![CDATA[my_dataset]]></Expression>
 					<Color>-16776961</Color>
-					<Expression2><![CDATA[Susceptible]]></Expression2>
+					<Expression2><![CDATA[Vulnerable]]></Expression2>
 					<Expression2Flag>true</Expression2Flag>
-							<Title><![CDATA[Susceptible]]></Title>
+							<Title><![CDATA[Vulnerable]]></Title>
 					</DatasetExpression>
 					<DatasetExpression>
 					<Id>1759587188471</Id>
